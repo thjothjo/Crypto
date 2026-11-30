@@ -1,0 +1,32 @@
+# NAME: Google
+# SOURCE: https://github.com/Repcz/Tool/blob/X/Surge/Rules/Google.list
+# UPDATED: 2026-11-30 17:02:23 (Asia/Taipei)
+# DOMAIN-SUFFIX: 19
+# DOMAIN-KEYWORD: 2
+# IP-CIDR: 2
+# TOTAL: 23
+# MAINTAINED: https://github.com/thjothjo/Crypto
+# NOTE: Based on Repcz/Tool Google.list. Removed googleapis.cn and gstatic.cn (moved to Direct.list / covered by China DOMAIN-SUFFIX,cn). DOMAIN-KEYWORD,google is kept, so recommended [Rule] puts Direct.list before this file.
+DOMAIN-SUFFIX,1e100.net
+DOMAIN-SUFFIX,2mdn.net
+DOMAIN-SUFFIX,app-measurement.net
+DOMAIN-SUFFIX,c.gle
+DOMAIN-SUFFIX,g.co
+DOMAIN-SUFFIX,ggpht.com
+DOMAIN-SUFFIX,goo.gl
+DOMAIN-SUFFIX,googleapis.com
+DOMAIN-SUFFIX,gstatic.com
+DOMAIN-SUFFIX,gvt0.com
+DOMAIN-SUFFIX,gvt1.com
+DOMAIN-SUFFIX,gvt2.com
+DOMAIN-SUFFIX,gvt3.com
+DOMAIN-SUFFIX,xn--ngstr-lra8j.com
+DOMAIN-SUFFIX,youtu.be
+DOMAIN-SUFFIX,youtube-nocookie.com
+DOMAIN-SUFFIX,youtube.com
+DOMAIN-SUFFIX,yt.be
+DOMAIN-SUFFIX,ytimg.com
+DOMAIN-KEYWORD,gmail
+DOMAIN-KEYWORD,google
+IP-CIDR,173.194.0.0/16,no-resolve
+IP-CIDR,74.125.0.0/16,no-resolve

@@ -1,0 +1,392 @@
+# NAME: Crypto
+# SOURCE: https://github.com/thjothjo/Crypto/blob/main/Crypto.list (based on blackmatrix7 rule/Surge/Crypto/Crypto.list)
+# UPDATED: 2026-11-30 17:02:23 (Asia/Taipei)
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 343
+# DOMAIN-KEYWORD: 4
+# TOTAL: 349
+# MAINTAINED: https://github.com/thjothjo/Crypto
+# NOTE: Maintained copy of the repository-root Crypto.list (keep both in sync). Existing subscription https://cdn.jsdelivr.net/gh/thjothjo/Crypto@main/Crypto.list remains valid.
+DOMAIN,claims.ftx.com
+DOMAIN,token-api.metaswap.codefi.network
+DOMAIN-KEYWORD,binance
+DOMAIN-KEYWORD,huobi
+DOMAIN-KEYWORD,metamask
+DOMAIN-KEYWORD,okx
+DOMAIN-SUFFIX,1inch.com
+DOMAIN-SUFFIX,1inch.io
+DOMAIN-SUFFIX,1ml.com
+DOMAIN-SUFFIX,aave.com
+DOMAIN-SUFFIX,acinq.co
+DOMAIN-SUFFIX,across.to
+DOMAIN-SUFFIX,aerodrome.finance
+DOMAIN-SUFFIX,aevo.xyz
+DOMAIN-SUFFIX,aex.com
+DOMAIN-SUFFIX,aicoin.com
+DOMAIN-SUFFIX,aimoon.com
+DOMAIN-SUFFIX,alchemy.com
+DOMAIN-SUFFIX,allbridge.io
+DOMAIN-SUFFIX,apex.exchange
+DOMAIN-SUFFIX,aptoslabs.com
+DOMAIN-SUFFIX,arbiscan.io
+DOMAIN-SUFFIX,arbitrum.io
+DOMAIN-SUFFIX,argent.xyz
+DOMAIN-SUFFIX,arkhamintelligence.com
+DOMAIN-SUFFIX,arkm.com
+DOMAIN-SUFFIX,asterdex.com
+DOMAIN-SUFFIX,avalanche.com
+DOMAIN-SUFFIX,avax.network
+DOMAIN-SUFFIX,axelar.network
+DOMAIN-SUFFIX,backpack.app
+DOMAIN-SUFFIX,backpack.exchange
+DOMAIN-SUFFIX,balancer.fi
+DOMAIN-SUFFIX,base.org
+DOMAIN-SUFFIX,basescan.org
+DOMAIN-SUFFIX,bibox.com
+DOMAIN-SUFFIX,bingx.com
+DOMAIN-SUFFIX,birdeye.so
+DOMAIN-SUFFIX,bisq.io
+DOMAIN-SUFFIX,bisq.network
+DOMAIN-SUFFIX,bitbank.cc
+DOMAIN-SUFFIX,bitcoin.it
+DOMAIN-SUFFIX,bitcoin.org
+DOMAIN-SUFFIX,bitcoinity.org
+DOMAIN-SUFFIX,bitcoinmagazine.com
+DOMAIN-SUFFIX,bitcointalk.org
+DOMAIN-SUFFIX,bitcoinvisuals.com
+DOMAIN-SUFFIX,bitderiv.com
+DOMAIN-SUFFIX,bitfinex.com
+DOMAIN-SUFFIX,bitflyer.com
+DOMAIN-SUFFIX,bitflyer.jp
+DOMAIN-SUFFIX,bitget.com
+DOMAIN-SUFFIX,bithumb.com
+DOMAIN-SUFFIX,bitkub.com
+DOMAIN-SUFFIX,bitmex.com
+DOMAIN-SUFFIX,bitnodes.io
+DOMAIN-SUFFIX,bitpanda.com
+DOMAIN-SUFFIX,bitso.com
+DOMAIN-SUFFIX,bitsquare.io
+DOMAIN-SUFFIX,bitstamp.net
+DOMAIN-SUFFIX,bitvavo.com
+DOMAIN-SUFFIX,block.one
+DOMAIN-SUFFIX,blockchain.com
+DOMAIN-SUFFIX,blockchair.com
+DOMAIN-SUFFIX,blockstream.info
+DOMAIN-SUFFIX,blofin.com
+DOMAIN-SUFFIX,bloks.io
+DOMAIN-SUFFIX,bluewallet.io
+DOMAIN-SUFFIX,blur.io
+DOMAIN-SUFFIX,bnbstatic.com
+DOMAIN-SUFFIX,bntrace.com
+DOMAIN-SUFFIX,boba.network
+DOMAIN-SUFFIX,bscscan.com
+DOMAIN-SUFFIX,btc.com
+DOMAIN-SUFFIX,btcbox.co.jp
+DOMAIN-SUFFIX,bubblemaps.io
+DOMAIN-SUFFIX,bungee.exchange
+DOMAIN-SUFFIX,bybit.com
+DOMAIN-SUFFIX,bytetree.com
+DOMAIN-SUFFIX,camelot.exchange
+DOMAIN-SUFFIX,cbeci.org
+DOMAIN-SUFFIX,celer.network
+DOMAIN-SUFFIX,cex.io
+DOMAIN-SUFFIX,chain.link
+DOMAIN-SUFFIX,chainalysis.com
+DOMAIN-SUFFIX,chainbroker.io
+DOMAIN-SUFFIX,chippay.com
+DOMAIN-SUFFIX,coin.dance
+DOMAIN-SUFFIX,coin98.com
+DOMAIN-SUFFIX,coinbase.com
+DOMAIN-SUFFIX,coincheck.com
+DOMAIN-SUFFIX,coincheckup.com
+DOMAIN-SUFFIX,coincodex.com
+DOMAIN-SUFFIX,coindcx.com
+DOMAIN-SUFFIX,coindesk.com
+DOMAIN-SUFFIX,coingecko.com
+DOMAIN-SUFFIX,coinglass.com
+DOMAIN-SUFFIX,coinmarketcap.com
+DOMAIN-SUFFIX,coinmetrics.io
+DOMAIN-SUFFIX,coinone.co.kr
+DOMAIN-SUFFIX,coinonecorp.com
+DOMAIN-SUFFIX,coinowo.com
+DOMAIN-SUFFIX,coins.ph
+DOMAIN-SUFFIX,cointelegraph.com
+DOMAIN-SUFFIX,cointrendz.com
+DOMAIN-SUFFIX,compound.finance
+DOMAIN-SUFFIX,compound.xyz
+DOMAIN-SUFFIX,cosmos.network
+DOMAIN-SUFFIX,cow.fi
+DOMAIN-SUFFIX,crunchbase.com
+DOMAIN-SUFFIX,crypto.com
+DOMAIN-SUFFIX,crypto51.app
+DOMAIN-SUFFIX,cryptoart.io
+DOMAIN-SUFFIX,cryptocompare.com
+DOMAIN-SUFFIX,cryptofees.info
+DOMAIN-SUFFIX,cryptoquant.com
+DOMAIN-SUFFIX,cryptorank.io
+DOMAIN-SUFFIX,cryptoslam.io
+DOMAIN-SUFFIX,curve.fi
+DOMAIN-SUFFIX,curve.finance
+DOMAIN-SUFFIX,dapp.review
+DOMAIN-SUFFIX,dappradar.com
+DOMAIN-SUFFIX,dcabtc.com
+DOMAIN-SUFFIX,debank.com
+DOMAIN-SUFFIX,debridge.com
+DOMAIN-SUFFIX,debridge.finance
+DOMAIN-SUFFIX,decrypt.co
+DOMAIN-SUFFIX,defieye.io
+DOMAIN-SUFFIX,defillama.com
+DOMAIN-SUFFIX,defined.fi
+DOMAIN-SUFFIX,defipulse.com
+DOMAIN-SUFFIX,defirate.com
+DOMAIN-SUFFIX,deribit.com
+DOMAIN-SUFFIX,devcon.org
+DOMAIN-SUFFIX,dexscreener.com
+DOMAIN-SUFFIX,dextools.io
+DOMAIN-SUFFIX,digiconomist.net
+DOMAIN-SUFFIX,digitalx.miraeasset.com
+DOMAIN-SUFFIX,dogecoin.com
+DOMAIN-SUFFIX,dovemetrics.com
+DOMAIN-SUFFIX,drift.trade
+DOMAIN-SUFFIX,dropsearn.com
+DOMAIN-SUFFIX,dune.com
+DOMAIN-SUFFIX,duneanalytics.com
+DOMAIN-SUFFIX,dydx.exchange
+DOMAIN-SUFFIX,dydx.trade
+DOMAIN-SUFFIX,dydx.xyz
+DOMAIN-SUFFIX,edgex.exchange
+DOMAIN-SUFFIX,eigencloud.xyz
+DOMAIN-SUFFIX,eigenlayer.xyz
+DOMAIN-SUFFIX,electrum.org
+DOMAIN-SUFFIX,eosflare.io
+DOMAIN-SUFFIX,eosnetwork.com
+DOMAIN-SUFFIX,eospark.com
+DOMAIN-SUFFIX,eostracker.io
+DOMAIN-SUFFIX,ethbeat.org
+DOMAIN-SUFFIX,ethena.fi
+DOMAIN-SUFFIX,ether.fi
+DOMAIN-SUFFIX,ethereum-magicians.org
+DOMAIN-SUFFIX,ethereum.cn
+DOMAIN-SUFFIX,ethereum.foundation
+DOMAIN-SUFFIX,ethereum.org
+DOMAIN-SUFFIX,ethereum.stackexchange.com
+DOMAIN-SUFFIX,ethermine.org
+DOMAIN-SUFFIX,ethernodes.org
+DOMAIN-SUFFIX,etherscan.com
+DOMAIN-SUFFIX,etherscan.io
+DOMAIN-SUFFIX,ethfans.org
+DOMAIN-SUFFIX,exodus.com
+DOMAIN-SUFFIX,f2pool.com
+DOMAIN-SUFFIX,filecoin.io
+DOMAIN-SUFFIX,flashbots.net
+DOMAIN-SUFFIX,fragment.com
+DOMAIN-SUFFIX,gains.trade
+DOMAIN-SUFFIX,gate.ac
+DOMAIN-SUFFIX,gate.com
+DOMAIN-SUFFIX,gate.io
+DOMAIN-SUFFIX,geckoterminal.com
+DOMAIN-SUFFIX,gemini.com
+DOMAIN-SUFFIX,getblock.io
+DOMAIN-SUFFIX,glassnode.com
+DOMAIN-SUFFIX,gmx.io
+DOMAIN-SUFFIX,gnosisscan.io
+DOMAIN-SUFFIX,grvt.io
+DOMAIN-SUFFIX,hashkey.com
+DOMAIN-SUFFIX,hbabit.com
+DOMAIN-SUFFIX,hbfile.net
+DOMAIN-SUFFIX,heco-scan.com
+DOMAIN-SUFFIX,hecochain.com
+DOMAIN-SUFFIX,htx.com
+DOMAIN-SUFFIX,hyperliquid.xyz
+DOMAIN-SUFFIX,icodrops.com
+DOMAIN-SUFFIX,indodax.com
+DOMAIN-SUFFIX,infura.io
+DOMAIN-SUFFIX,intotheblock.com
+DOMAIN-SUFFIX,ipfs.io
+DOMAIN-SUFFIX,jaxx.io
+DOMAIN-SUFFIX,jito.network
+DOMAIN-SUFFIX,jumper.exchange
+DOMAIN-SUFFIX,jumper.xyz
+DOMAIN-SUFFIX,jup.ag
+DOMAIN-SUFFIX,kamino.com
+DOMAIN-SUFFIX,kamino.finance
+DOMAIN-SUFFIX,keplr.app
+DOMAIN-SUFFIX,korbit.co.kr
+DOMAIN-SUFFIX,kraken.com
+DOMAIN-SUFFIX,kucoin.com
+DOMAIN-SUFFIX,kyberswap.com
+DOMAIN-SUFFIX,l2beat.com
+DOMAIN-SUFFIX,layerzero.network
+DOMAIN-SUFFIX,lbank.com
+DOMAIN-SUFFIX,leather.io
+DOMAIN-SUFFIX,ledger.com
+DOMAIN-SUFFIX,li.fi
+DOMAIN-SUFFIX,lido.fi
+DOMAIN-SUFFIX,lighter.xyz
+DOMAIN-SUFFIX,lightning.community
+DOMAIN-SUFFIX,lightning.engineering
+DOMAIN-SUFFIX,linea.build
+DOMAIN-SUFFIX,lineascan.build
+DOMAIN-SUFFIX,localbitcoins.com
+DOMAIN-SUFFIX,magiceden.io
+DOMAIN-SUFFIX,makerdao.com
+DOMAIN-SUFFIX,marinade.finance
+DOMAIN-SUFFIX,masternodes.online
+DOMAIN-SUFFIX,matcha.xyz
+DOMAIN-SUFFIX,mathwallet.org
+DOMAIN-SUFFIX,mdex.com
+DOMAIN-SUFFIX,mdex.me
+DOMAIN-SUFFIX,mempool.space
+DOMAIN-SUFFIX,messari.io
+DOMAIN-SUFFIX,meteora.ag
+DOMAIN-SUFFIX,mexc.com
+DOMAIN-SUFFIX,mintscan.io
+DOMAIN-SUFFIX,morpho.org
+DOMAIN-SUFFIX,myetherwallet.com
+DOMAIN-SUFFIX,nansen.ai
+DOMAIN-SUFFIX,near.org
+DOMAIN-SUFFIX,nearblocks.io
+DOMAIN-SUFFIX,nexo.com
+DOMAIN-SUFFIX,nftcalendar.io
+DOMAIN-SUFFIX,nftgo.io
+DOMAIN-SUFFIX,nftscan.com
+DOMAIN-SUFFIX,nonfungible.com
+DOMAIN-SUFFIX,okex.com
+DOMAIN-SUFFIX,oklink.com
+DOMAIN-SUFFIX,onekey.so
+DOMAIN-SUFFIX,opensea.io
+DOMAIN-SUFFIX,optimism.io
+DOMAIN-SUFFIX,orbiter.finance
+DOMAIN-SUFFIX,orca.so
+DOMAIN-SUFFIX,ordiscan.com
+DOMAIN-SUFFIX,pacifica.fi
+DOMAIN-SUFFIX,pancake.xyz
+DOMAIN-SUFFIX,pancakeswap.com
+DOMAIN-SUFFIX,pancakeswap.finance
+DOMAIN-SUFFIX,paradex.trade
+DOMAIN-SUFFIX,paraswap.io
+DOMAIN-SUFFIX,parity.io
+DOMAIN-SUFFIX,paxful.com
+DOMAIN-SUFFIX,pendle.finance
+DOMAIN-SUFFIX,phantom.app
+DOMAIN-SUFFIX,phantom.com
+DOMAIN-SUFFIX,phemex.com
+DOMAIN-SUFFIX,pionex.com
+DOMAIN-SUFFIX,poloniex.com
+DOMAIN-SUFFIX,polygon.technology
+DOMAIN-SUFFIX,polygonscan.com
+DOMAIN-SUFFIX,polymarket.com
+DOMAIN-SUFFIX,poolin.com
+DOMAIN-SUFFIX,portalbridge.com
+DOMAIN-SUFFIX,quicknode.com
+DOMAIN-SUFFIX,rabby.io
+DOMAIN-SUFFIX,rainbow.me
+DOMAIN-SUFFIX,raydium.io
+DOMAIN-SUFFIX,ready.co
+DOMAIN-SUFFIX,relay.link
+DOMAIN-SUFFIX,reown.com
+DOMAIN-SUFFIX,revoke.cash
+DOMAIN-SUFFIX,rocketpool.net
+DOMAIN-SUFFIX,routescan.io
+DOMAIN-SUFFIX,safe.global
+DOMAIN-SUFFIX,safepal.com
+DOMAIN-SUFFIX,scroll.io
+DOMAIN-SUFFIX,scrollscan.com
+DOMAIN-SUFFIX,sky.money
+DOMAIN-SUFFIX,snapshot.org
+DOMAIN-SUFFIX,snowscan.xyz
+DOMAIN-SUFFIX,snowtrace.io
+DOMAIN-SUFFIX,socket.tech
+DOMAIN-SUFFIX,solana.com
+DOMAIN-SUFFIX,solflare.com
+DOMAIN-SUFFIX,solscan.io
+DOMAIN-SUFFIX,spark.fi
+DOMAIN-SUFFIX,spark.finance
+DOMAIN-SUFFIX,sparrowwallet.com
+DOMAIN-SUFFIX,standx.com
+DOMAIN-SUFFIX,stargate.finance
+DOMAIN-SUFFIX,starknet.io
+DOMAIN-SUFFIX,subscan.io
+DOMAIN-SUFFIX,sui.io
+DOMAIN-SUFFIX,suiscan.xyz
+DOMAIN-SUFFIX,sunswap.com
+DOMAIN-SUFFIX,sushi.com
+DOMAIN-SUFFIX,swissborg.com
+DOMAIN-SUFFIX,symbiosis.finance
+DOMAIN-SUFFIX,synthetix.io
+DOMAIN-SUFFIX,talos.com
+DOMAIN-SUFFIX,tensor.trade
+DOMAIN-SUFFIX,tether.to
+DOMAIN-SUFFIX,theblock.co
+DOMAIN-SUFFIX,thegraph.com
+DOMAIN-SUFFIX,thetie.io
+DOMAIN-SUFFIX,token.im
+DOMAIN-SUFFIX,tokenpocket.pro
+DOMAIN-SUFFIX,tokenterminal.com
+DOMAIN-SUFFIX,tokenview.io
+DOMAIN-SUFFIX,ton.org
+DOMAIN-SUFFIX,tonscan.org
+DOMAIN-SUFFIX,tonviewer.com
+DOMAIN-SUFFIX,traderjoexyz.com
+DOMAIN-SUFFIX,tradingview.com
+DOMAIN-SUFFIX,trezor.io
+DOMAIN-SUFFIX,tronlink.org
+DOMAIN-SUFFIX,tronscan.org
+DOMAIN-SUFFIX,trustwallet.com
+DOMAIN-SUFFIX,trustwalletapp.com
+DOMAIN-SUFFIX,ultrasound.money
+DOMAIN-SUFFIX,unisat.io
+DOMAIN-SUFFIX,uniswap.org
+DOMAIN-SUFFIX,upbit.com
+DOMAIN-SUFFIX,variational.io
+DOMAIN-SUFFIX,velodrome.finance
+DOMAIN-SUFFIX,velora.xyz
+DOMAIN-SUFFIX,vfat.tools
+DOMAIN-SUFFIX,vitalik.ca
+DOMAIN-SUFFIX,walletconnect.com
+DOMAIN-SUFFIX,watchtheburn.com
+DOMAIN-SUFFIX,wbtc.network
+DOMAIN-SUFFIX,whitebit.com
+DOMAIN-SUFFIX,woo.org
+DOMAIN-SUFFIX,woofi.com
+DOMAIN-SUFFIX,woox.io
+DOMAIN-SUFFIX,wormhole.com
+DOMAIN-SUFFIX,xverse.app
+DOMAIN-SUFFIX,zb.app
+DOMAIN-SUFFIX,zerion.io
+DOMAIN-SUFFIX,zkscan.io
+DOMAIN-SUFFIX,zksync.io
+# --- Commented out 2026-11-30 (verified defunct or no longer the crypto site) ---
+# DOMAIN-SUFFIX,apy999.com # broken redirect to apr999.com, which does not resolve
+# DOMAIN-SUFFIX,asproex.com # no address records
+# DOMAIN-SUFFIX,asproexapi.com # domain has no nameservers
+# DOMAIN-SUFFIX,bitnodes.earn.com # redirects to an unrelated SEO site; bitnodes.io added
+# DOMAIN-SUFFIX,bitquick.co # exchange closed; host is an empty default page
+# DOMAIN-SUFFIX,bittrex.com # platform decommissioned in 2026; site is a farewell page
+# DOMAIN-SUFFIX,bnappzh.co # domain has no nameservers
+# DOMAIN-SUFFIX,bnappzh.com # domain has no nameservers
+# DOMAIN-SUFFIX,bnappzh.mobi # domain has no nameservers
+# DOMAIN-SUFFIX,bsc.getblock.io # host does not resolve; getblock.io added
+# DOMAIN-SUFFIX,coinonecore.com # no address records; coinone.co.kr and coinonecorp.com kept
+# DOMAIN-SUFFIX,docs.lotu.sh # domain has no nameservers; Lotus docs are under filecoin.io
+# DOMAIN-SUFFIX,earni.fi # HTTPS returns 404
+# DOMAIN-SUFFIX,eos.io # no address records; official site is eosnetwork.com
+# DOMAIN-SUFFIX,ethgasstation.info # retired 2023-07-01; farewell page only
+# DOMAIN-SUFFIX,ewapool.net # domain has no nameservers
+# DOMAIN-SUFFIX,ftx.com # exchange collapsed; certificate for ftx.com expired 2026-11-13. claims.ftx.com kept
+# DOMAIN-SUFFIX,hecoview.com # no address records; HECO chain was retired
+# DOMAIN-SUFFIX,liquid.com # exchange closed; page only links to claims.ftx.com
+# DOMAIN-SUFFIX,loanscan.io # product shut down; redirects to a closure post
+# DOMAIN-SUFFIX,localbitcoinschain.com # domain has no nameservers
+# DOMAIN-SUFFIX,makersplace.com # marketplace offline; site is a story page
+# DOMAIN-SUFFIX,mdex.co # domain has no nameservers
+# DOMAIN-SUFFIX,mdex.one # no address records
+# DOMAIN-SUFFIX,nyctale.io # domain now serves an unrelated gambling site
+# DOMAIN-SUFFIX,poly.network # domain now serves an unrelated sweepstakes casino
+# DOMAIN-SUFFIX,stateofthedapps.com # product discontinued; domain redirects to CoinGecko
+# DOMAIN-SUFFIX,tokenview.com # domain has no nameservers; tokenview.io added
+# DOMAIN-SUFFIX,tradeblock.com # TradeBlock shut down; host no longer serves the product
+# DOMAIN-SUFFIX,viewbase.com # domain now serves an unrelated casino site
+# DOMAIN-SUFFIX,zb.com # no address records
+# DOMAIN-SUFFIX,zb.io # domain now serves an unrelated company (Cogence.ai)
+# DOMAIN-SUFFIX,zb.live # CloudFront target no longer resolves

@@ -1,0 +1,78 @@
+# NAME: Direct
+# SOURCE: https://github.com/Repcz/Tool/blob/X/Surge/Rules/Direct.list
+# UPDATED: 2026-11-30 17:02:23 (Asia/Taipei)
+# DOMAIN: 31
+# DOMAIN-SUFFIX: 32
+# TOTAL: 63
+# MAINTAINED: https://github.com/thjothjo/Crypto
+# NOTE: Based on Repcz/Tool Direct.list, plus curated mainland DIRECT additions (ByteDance/Douyin, Google/Microsoft China CDNs, Steam China CDN, CNKI and others). Place before Google.list so googleapis.cn is not eaten by DOMAIN-KEYWORD,google.
+DOMAIN,alt1-mtalk.google.com
+DOMAIN,alt2-mtalk.google.com
+DOMAIN,alt3-mtalk.google.com
+DOMAIN,alt4-mtalk.google.com
+DOMAIN,alt5-mtalk.google.com
+DOMAIN,alt6-mtalk.google.com
+DOMAIN,alt7-mtalk.google.com
+DOMAIN,alt8-mtalk.google.com
+DOMAIN,analytics.strava.com
+DOMAIN,api.goodnotescloud.com
+DOMAIN,app.adjust.com
+DOMAIN,app.appsflyer.com
+DOMAIN,bdtj.tagtic.cn
+DOMAIN,clientservices.googleapis.com
+DOMAIN,dl.google.com
+DOMAIN,dl.l.google.com
+DOMAIN,fairplay.l.qq.com
+DOMAIN,livew.l.qq.com
+DOMAIN,log.mmstat.com
+DOMAIN,loopback.nssurge.com
+DOMAIN,msg.umeng.com
+DOMAIN,msg.umengcloud.com
+DOMAIN,mtalk.google.com
+DOMAIN,redirector.gvt1.com
+DOMAIN,sycm.mmstat.com
+DOMAIN,update.googleapis.com
+DOMAIN,vd.l.qq.com
+DOMAIN,vi.l.qq.com
+DOMAIN-SUFFIX,blog.google
+DOMAIN-SUFFIX,cnspeedtest.cn
+DOMAIN-SUFFIX,fileball.app
+DOMAIN-SUFFIX,goodnotesapp.com.cn
+DOMAIN-SUFFIX,googletraveladservices.com
+DOMAIN-SUFFIX,pianyuan.org
+# --- Added 2026-11-30 (Asia/Taipei): mainland services previously caught by earlier proxy lists ---
+# ByteDance China / Douyin (TikTok international stays in TikTok.list; more-specific AI subdomains stay in AI.list)
+DOMAIN-SUFFIX,bytedance.com
+DOMAIN-SUFFIX,douyin.com
+DOMAIN-SUFFIX,douyinstatic.com
+DOMAIN-SUFFIX,douyinvod.com
+DOMAIN-SUFFIX,musemuse.cn
+# Google China legal-entity CDNs (accessible in mainland; DOMAIN-KEYWORD,google would otherwise catch googleapis.cn)
+DOMAIN-SUFFIX,googleapis.cn
+DOMAIN-SUFFIX,gstatic.cn
+# Steam China download CDN (Perfect World / tnkjmec)
+DOMAIN-SUFFIX,steamcontent.tnkjmec.com
+# Amazon China image CDN
+DOMAIN,images-cn.ssl-images-amazon.com
+DOMAIN,images-cn-8.ssl-images-amazon.com
+# Microsoft / Bing / 小冰 China and Office CDN
+DOMAIN-SUFFIX,cn.bing.com
+DOMAIN-SUFFIX,cn.bing.net
+DOMAIN-SUFFIX,bj1.api.bing.com
+DOMAIN-SUFFIX,ditu.live.com
+DOMAIN-SUFFIX,xiaoice.com
+DOMAIN-SUFFIX,officecdn-microsoft-com.akamaized.net
+# Other clearly-mainland services that were in Proxy.list
+DOMAIN-SUFFIX,hpstore-china.com
+DOMAIN-SUFFIX,cnki.net
+DOMAIN-SUFFIX,cqvip.com
+DOMAIN-SUFFIX,wanfangdata.com
+DOMAIN-SUFFIX,pkulaw.com
+DOMAIN-SUFFIX,265.com
+DOMAIN-SUFFIX,kuke.com
+DOMAIN-SUFFIX,pinyinxiang.com
+DOMAIN-SUFFIX,amz123.com
+DOMAIN,licdn.cn.cdn20.com
+DOMAIN-SUFFIX,c.mi.com
+DOMAIN-SUFFIX,github-avatars.oss-cn-hongkong.aliyuncs.com
+DOMAIN-SUFFIX,gitlab-assets.oss-cn-hongkong.aliyuncs.com
