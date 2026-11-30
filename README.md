@@ -62,7 +62,7 @@ Crypto = select, Proxy, DIRECT
 | `Telegram.list` | Telegram |
 | `Twitter.list` / `Facebook.list` / `TikTok.list` | Social |
 | `Steam.list` / `Epic.list` | Game |
-| `PayPal.list` | Global（或自建 PayPal 组） |
+| `PayPal.list` | PayPal |
 | `Emby.list` | Emby |
 | `Spotify.list` | Spotify |
 | `Bahamut.list` / `Netflix.list` / `PrimeVideo.list` / `HBO.list` | Streaming |
@@ -78,12 +78,17 @@ Crypto = select, Proxy, DIRECT
 
 `https://raw.githubusercontent.com/thjothjo/Crypto/main/surge/<File>.list`
 
-可直接替换的 `[Rule]` 片段见 [`surge/profile-snippet.conf`](surge/profile-snippet.conf)。把这段贴进配置前，先确认策略组名已存在，并保留你自己的局域网 / Tailscale / `FINAL` 规则。
+可直接替换的 `[Rule]` 片段见 [`surge/profile-snippet.conf`](surge/profile-snippet.conf)。把这段贴进配置前，先在 `[Proxy Group]` 里加一个名为 PayPal 的策略组，并确认其他策略组名已存在，同时保留你自己的局域网 / Tailscale / `FINAL` 规则。可直接贴的策略组示例（选项里保留 Global 和旧配置曾用过的 Google）：
+
+```ini
+[Proxy Group]
+PayPal = select, Global, Google, DIRECT
+```
 
 ### 推荐顺序（为什么这样排）
 
 1. **Ads / Reject 最先**：广告照样拦截，即使域名也出现在国内列表里。
-2. **AI、Claude、Crypto、Telegram、Social、Game、PayPal、流媒体先于 Direct/China**：国际服务继续走自己的策略组。TikTok 国际站（`tiktok.com` 等）仍走 Social；更具体的 AI 主机（例如 `abtestvm-sg.bytedance.com`）仍走 AI；PayPal 的 `.cn` 品牌域仍走 PayPal/Global。
+2. **AI、Claude、Crypto、Telegram、Social、Game、PayPal、流媒体先于 Direct/China**：国际服务继续走自己的策略组。TikTok 国际站（`tiktok.com` 等）仍走 Social；更具体的 AI 主机（例如 `abtestvm-sg.bytedance.com`）仍走 AI；PayPal 的 `.cn` 品牌域仍走独立的 PayPal 组。
 3. **Direct.list 放在 Google.list 前面**：`googleapis.cn`、`gstatic.cn` 必须直连。如果 Google 列表先匹配，`DOMAIN-KEYWORD,google` 会把 `googleapis.cn` 吃掉。
 4. **China.list 放在 Proxy.list / Global 前面**：这是关键修复。原先若把残缺的 ChinaMax 放在 Proxy / Microsoft / Google 后面，列表里的国内域（含大量 `.cn`）会先被 Proxy 命中，走进全局代理。
 5. 片段末尾保留 `GEOIP,CN,DIRECT` 和 `FINAL,Global`，作为 IP 层兜底。
@@ -119,7 +124,7 @@ The `surge/` files are meant to be used as `RULE-SET` sources. Prefer jsDelivr:
 
 https://cdn.jsdelivr.net/gh/thjothjo/Crypto@main/surge/<File>.list
 
-A drop-in `[Rule]` fragment, with the policy-group names above and the rationale for rule order, is in [`surge/profile-snippet.conf`](surge/profile-snippet.conf). PayPal is the official Surge list, not the Loon edition. `China.list` is based on blackmatrix7's full `ChinaMaxNoIP_All.list`, not the short stub named `ChinaMaxNoIP.list`.
+A drop-in `[Rule]` fragment, with the policy-group names above and the rationale for rule order, is in [`surge/profile-snippet.conf`](surge/profile-snippet.conf). PayPal uses the official Surge list (not the Loon edition) and a dedicated `PayPal` policy group; add `PayPal = select, Global, Google, DIRECT` under `[Proxy Group]` before pasting the rules. `China.list` is based on blackmatrix7's full `ChinaMaxNoIP_All.list`, not the short stub named `ChinaMaxNoIP.list`.
 
 ```ini
 [Rule]
