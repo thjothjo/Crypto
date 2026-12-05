@@ -4,8 +4,8 @@
 # UPDATED: 2026-11-30 08:33:26
 # DOMAIN: 2
 # DOMAIN-KEYWORD: 4
-# DOMAIN-SUFFIX: 343
-# TOTAL: 349
+# DOMAIN-SUFFIX: 345
+# TOTAL: 351
 # MAINTAINED: https://github.com/thjothjo/Crypto
 # NOTE: Maintained Surge list based on rule/Surge/Crypto/Crypto.list (upstream UPDATED 2025-06-06). Not a fork of the ios_rule_script monorepo.
 # Rules are grouped by type and sorted alphabetically. Commented lines are not rules.
@@ -100,6 +100,7 @@ DOMAIN-SUFFIX,chainbroker.io
 DOMAIN-SUFFIX,chippay.com
 DOMAIN-SUFFIX,coin.dance
 DOMAIN-SUFFIX,coin98.com
+DOMAIN-SUFFIX,coinall.ltd
 DOMAIN-SUFFIX,coinbase.com
 DOMAIN-SUFFIX,coincheck.com
 DOMAIN-SUFFIX,coincheckup.com
@@ -188,6 +189,7 @@ DOMAIN-SUFFIX,gains.trade
 DOMAIN-SUFFIX,gate.ac
 DOMAIN-SUFFIX,gate.com
 DOMAIN-SUFFIX,gate.io
+DOMAIN-SUFFIX,gateio.ws
 DOMAIN-SUFFIX,geckoterminal.com
 DOMAIN-SUFFIX,gemini.com
 DOMAIN-SUFFIX,getblock.io
