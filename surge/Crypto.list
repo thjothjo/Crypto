@@ -1,18 +1,20 @@
 # NAME: Crypto
 # SOURCE: https://github.com/thjothjo/Crypto/blob/main/Crypto.list (based on blackmatrix7 rule/Surge/Crypto/Crypto.list)
-# UPDATED: 2026-11-30 17:02:23 (Asia/Taipei)
+# UPDATED: 2026-12-07 09:56:18 (Asia/Taipei)
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 343
+# DOMAIN-SUFFIX: 355
 # DOMAIN-KEYWORD: 4
-# TOTAL: 349
+# TOTAL: 361
 # MAINTAINED: https://github.com/thjothjo/Crypto
 # NOTE: Maintained copy of the repository-root Crypto.list (keep both in sync). Existing subscription https://cdn.jsdelivr.net/gh/thjothjo/Crypto@main/Crypto.list remains valid.
 DOMAIN,claims.ftx.com
 DOMAIN,token-api.metaswap.codefi.network
+
 DOMAIN-KEYWORD,binance
 DOMAIN-KEYWORD,huobi
 DOMAIN-KEYWORD,metamask
 DOMAIN-KEYWORD,okx
+
 DOMAIN-SUFFIX,1inch.com
 DOMAIN-SUFFIX,1inch.io
 DOMAIN-SUFFIX,1ml.com
@@ -37,6 +39,7 @@ DOMAIN-SUFFIX,asterdex.com
 DOMAIN-SUFFIX,avalanche.com
 DOMAIN-SUFFIX,avax.network
 DOMAIN-SUFFIX,axelar.network
+DOMAIN-SUFFIX,axiom.trade
 DOMAIN-SUFFIX,backpack.app
 DOMAIN-SUFFIX,backpack.exchange
 DOMAIN-SUFFIX,balancer.fi
@@ -54,13 +57,13 @@ DOMAIN-SUFFIX,bitcoinity.org
 DOMAIN-SUFFIX,bitcoinmagazine.com
 DOMAIN-SUFFIX,bitcointalk.org
 DOMAIN-SUFFIX,bitcoinvisuals.com
-DOMAIN-SUFFIX,bitderiv.com
 DOMAIN-SUFFIX,bitfinex.com
 DOMAIN-SUFFIX,bitflyer.com
 DOMAIN-SUFFIX,bitflyer.jp
 DOMAIN-SUFFIX,bitget.com
 DOMAIN-SUFFIX,bithumb.com
 DOMAIN-SUFFIX,bitkub.com
+DOMAIN-SUFFIX,bitmart.com
 DOMAIN-SUFFIX,bitmex.com
 DOMAIN-SUFFIX,bitnodes.io
 DOMAIN-SUFFIX,bitpanda.com
@@ -68,7 +71,6 @@ DOMAIN-SUFFIX,bitso.com
 DOMAIN-SUFFIX,bitsquare.io
 DOMAIN-SUFFIX,bitstamp.net
 DOMAIN-SUFFIX,bitvavo.com
-DOMAIN-SUFFIX,block.one
 DOMAIN-SUFFIX,blockchain.com
 DOMAIN-SUFFIX,blockchair.com
 DOMAIN-SUFFIX,blockstream.info
@@ -88,6 +90,7 @@ DOMAIN-SUFFIX,bybit.com
 DOMAIN-SUFFIX,bytetree.com
 DOMAIN-SUFFIX,camelot.exchange
 DOMAIN-SUFFIX,cbeci.org
+DOMAIN-SUFFIX,ccaf.io
 DOMAIN-SUFFIX,celer.network
 DOMAIN-SUFFIX,cex.io
 DOMAIN-SUFFIX,chain.link
@@ -96,6 +99,7 @@ DOMAIN-SUFFIX,chainbroker.io
 DOMAIN-SUFFIX,chippay.com
 DOMAIN-SUFFIX,coin.dance
 DOMAIN-SUFFIX,coin98.com
+DOMAIN-SUFFIX,coinall.ltd
 DOMAIN-SUFFIX,coinbase.com
 DOMAIN-SUFFIX,coincheck.com
 DOMAIN-SUFFIX,coincheckup.com
@@ -137,7 +141,6 @@ DOMAIN-SUFFIX,decrypt.co
 DOMAIN-SUFFIX,defieye.io
 DOMAIN-SUFFIX,defillama.com
 DOMAIN-SUFFIX,defined.fi
-DOMAIN-SUFFIX,defipulse.com
 DOMAIN-SUFFIX,defirate.com
 DOMAIN-SUFFIX,deribit.com
 DOMAIN-SUFFIX,devcon.org
@@ -160,13 +163,11 @@ DOMAIN-SUFFIX,eigenlayer.xyz
 DOMAIN-SUFFIX,electrum.org
 DOMAIN-SUFFIX,eosflare.io
 DOMAIN-SUFFIX,eosnetwork.com
-DOMAIN-SUFFIX,eospark.com
 DOMAIN-SUFFIX,eostracker.io
 DOMAIN-SUFFIX,ethbeat.org
 DOMAIN-SUFFIX,ethena.fi
 DOMAIN-SUFFIX,ether.fi
 DOMAIN-SUFFIX,ethereum-magicians.org
-DOMAIN-SUFFIX,ethereum.cn
 DOMAIN-SUFFIX,ethereum.foundation
 DOMAIN-SUFFIX,ethereum.org
 DOMAIN-SUFFIX,ethereum.stackexchange.com
@@ -174,30 +175,35 @@ DOMAIN-SUFFIX,ethermine.org
 DOMAIN-SUFFIX,ethernodes.org
 DOMAIN-SUFFIX,etherscan.com
 DOMAIN-SUFFIX,etherscan.io
-DOMAIN-SUFFIX,ethfans.org
 DOMAIN-SUFFIX,exodus.com
+DOMAIN-SUFFIX,extended.exchange
 DOMAIN-SUFFIX,f2pool.com
 DOMAIN-SUFFIX,filecoin.io
 DOMAIN-SUFFIX,flashbots.net
+DOMAIN-SUFFIX,flowscan.xyz
 DOMAIN-SUFFIX,fragment.com
 DOMAIN-SUFFIX,gains.trade
 DOMAIN-SUFFIX,gate.ac
 DOMAIN-SUFFIX,gate.com
 DOMAIN-SUFFIX,gate.io
+DOMAIN-SUFFIX,gateio.ws
 DOMAIN-SUFFIX,geckoterminal.com
 DOMAIN-SUFFIX,gemini.com
 DOMAIN-SUFFIX,getblock.io
 DOMAIN-SUFFIX,glassnode.com
+DOMAIN-SUFFIX,gmgn.ai
 DOMAIN-SUFFIX,gmx.io
 DOMAIN-SUFFIX,gnosisscan.io
 DOMAIN-SUFFIX,grvt.io
 DOMAIN-SUFFIX,hashkey.com
 DOMAIN-SUFFIX,hbabit.com
 DOMAIN-SUFFIX,hbfile.net
-DOMAIN-SUFFIX,heco-scan.com
-DOMAIN-SUFFIX,hecochain.com
 DOMAIN-SUFFIX,htx.com
+DOMAIN-SUFFIX,hydromancer.xyz
+DOMAIN-SUFFIX,hyperevmscan.io
 DOMAIN-SUFFIX,hyperliquid.xyz
+DOMAIN-SUFFIX,hyperscan.com
+DOMAIN-SUFFIX,hypurrscan.io
 DOMAIN-SUFFIX,icodrops.com
 DOMAIN-SUFFIX,indodax.com
 DOMAIN-SUFFIX,infura.io
@@ -220,6 +226,7 @@ DOMAIN-SUFFIX,layerzero.network
 DOMAIN-SUFFIX,lbank.com
 DOMAIN-SUFFIX,leather.io
 DOMAIN-SUFFIX,ledger.com
+DOMAIN-SUFFIX,lfj.gg
 DOMAIN-SUFFIX,li.fi
 DOMAIN-SUFFIX,lido.fi
 DOMAIN-SUFFIX,lighter.xyz
@@ -243,6 +250,7 @@ DOMAIN-SUFFIX,mexc.com
 DOMAIN-SUFFIX,mintscan.io
 DOMAIN-SUFFIX,morpho.org
 DOMAIN-SUFFIX,myetherwallet.com
+DOMAIN-SUFFIX,nado.xyz
 DOMAIN-SUFFIX,nansen.ai
 DOMAIN-SUFFIX,near.org
 DOMAIN-SUFFIX,nearblocks.io
@@ -260,6 +268,7 @@ DOMAIN-SUFFIX,orbiter.finance
 DOMAIN-SUFFIX,orca.so
 DOMAIN-SUFFIX,ordiscan.com
 DOMAIN-SUFFIX,pacifica.fi
+DOMAIN-SUFFIX,padre.gg
 DOMAIN-SUFFIX,pancake.xyz
 DOMAIN-SUFFIX,pancakeswap.com
 DOMAIN-SUFFIX,pancakeswap.finance
@@ -278,6 +287,7 @@ DOMAIN-SUFFIX,polygonscan.com
 DOMAIN-SUFFIX,polymarket.com
 DOMAIN-SUFFIX,poolin.com
 DOMAIN-SUFFIX,portalbridge.com
+DOMAIN-SUFFIX,pump.fun
 DOMAIN-SUFFIX,quicknode.com
 DOMAIN-SUFFIX,rabby.io
 DOMAIN-SUFFIX,rainbow.me
@@ -292,12 +302,14 @@ DOMAIN-SUFFIX,safe.global
 DOMAIN-SUFFIX,safepal.com
 DOMAIN-SUFFIX,scroll.io
 DOMAIN-SUFFIX,scrollscan.com
+DOMAIN-SUFFIX,sentora.com
 DOMAIN-SUFFIX,sky.money
 DOMAIN-SUFFIX,snapshot.org
 DOMAIN-SUFFIX,snowscan.xyz
 DOMAIN-SUFFIX,snowtrace.io
 DOMAIN-SUFFIX,socket.tech
 DOMAIN-SUFFIX,solana.com
+DOMAIN-SUFFIX,solana.fm
 DOMAIN-SUFFIX,solflare.com
 DOMAIN-SUFFIX,solscan.io
 DOMAIN-SUFFIX,spark.fi
@@ -327,6 +339,7 @@ DOMAIN-SUFFIX,tokenview.io
 DOMAIN-SUFFIX,ton.org
 DOMAIN-SUFFIX,tonscan.org
 DOMAIN-SUFFIX,tonviewer.com
+DOMAIN-SUFFIX,trade.xyz
 DOMAIN-SUFFIX,traderjoexyz.com
 DOMAIN-SUFFIX,tradingview.com
 DOMAIN-SUFFIX,trezor.io
@@ -346,16 +359,18 @@ DOMAIN-SUFFIX,vitalik.ca
 DOMAIN-SUFFIX,walletconnect.com
 DOMAIN-SUFFIX,watchtheburn.com
 DOMAIN-SUFFIX,wbtc.network
+DOMAIN-SUFFIX,weex.com
 DOMAIN-SUFFIX,whitebit.com
 DOMAIN-SUFFIX,woo.org
 DOMAIN-SUFFIX,woofi.com
 DOMAIN-SUFFIX,woox.io
 DOMAIN-SUFFIX,wormhole.com
+DOMAIN-SUFFIX,xprnetwork.org
 DOMAIN-SUFFIX,xverse.app
-DOMAIN-SUFFIX,zb.app
 DOMAIN-SUFFIX,zerion.io
 DOMAIN-SUFFIX,zkscan.io
 DOMAIN-SUFFIX,zksync.io
+
 # --- Commented out 2026-11-30 (verified defunct or no longer the crypto site) ---
 # DOMAIN-SUFFIX,apy999.com # broken redirect to apr999.com, which does not resolve
 # DOMAIN-SUFFIX,asproex.com # no address records
@@ -390,3 +405,15 @@ DOMAIN-SUFFIX,zksync.io
 # DOMAIN-SUFFIX,zb.com # no address records
 # DOMAIN-SUFFIX,zb.io # domain now serves an unrelated company (Cogence.ai)
 # DOMAIN-SUFFIX,zb.live # CloudFront target no longer resolves
+
+# --- Commented out 2026-12-07 (verified defunct or no longer the crypto site) ---
+# DOMAIN-SUFFIX,bitderiv.com # HTTPS is not TLS; HTTP redirects to NXDOMAIN www.bitderiv.com
+# DOMAIN-SUFFIX,block.one # no longer the Block.one site; host returns Flywheel unknown-domain / Forbidden page
+# DOMAIN-SUFFIX,defipulse.com # parked at Namecheap; product is offline
+# DOMAIN-SUFFIX,eospark.com # explorer announced closure; origin returns Cloudflare 521
+# DOMAIN-SUFFIX,ethereum.cn # Vercel deployment paused; site is no longer served
+# DOMAIN-SUFFIX,ethfans.org # domain now redirects to unrelated site boydsatellitegallery.com
+# DOMAIN-SUFFIX,heco-scan.com # HTTP 404; HECO chain was retired
+# DOMAIN-SUFFIX,hecochain.com # HTTPS broken, HTTP 404; HECO chain was retired
+# DOMAIN-SUFFIX,zb.app # HTTPS broken, origin HTTP 502; other ZB domains already retired
+
